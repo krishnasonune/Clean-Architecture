@@ -1,0 +1,11 @@
+/home/krishna/clean-architecture/Domain/bin/Debug/net10.0/Domain.deps.json
+/home/krishna/clean-architecture/Domain/bin/Debug/net10.0/Domain.dll
+/home/krishna/clean-architecture/Domain/bin/Debug/net10.0/Domain.pdb
+/home/krishna/clean-architecture/Domain/obj/Debug/net10.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/krishna/clean-architecture/Domain/obj/Debug/net10.0/Domain.AssemblyInfoInputs.cache
+/home/krishna/clean-architecture/Domain/obj/Debug/net10.0/Domain.AssemblyInfo.cs
+/home/krishna/clean-architecture/Domain/obj/Debug/net10.0/Domain.csproj.CoreCompileInputs.cache
+/home/krishna/clean-architecture/Domain/obj/Debug/net10.0/Domain.dll
+/home/krishna/clean-architecture/Domain/obj/Debug/net10.0/refint/Domain.dll
+/home/krishna/clean-architecture/Domain/obj/Debug/net10.0/Domain.pdb
+/home/krishna/clean-architecture/Domain/obj/Debug/net10.0/ref/Domain.dll

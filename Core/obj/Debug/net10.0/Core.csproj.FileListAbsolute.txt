@@ -1,0 +1,17 @@
+/home/krishna/clean-architecture/Core/bin/Debug/net10.0/Core.deps.json
+/home/krishna/clean-architecture/Core/bin/Debug/net10.0/Core.dll
+/home/krishna/clean-architecture/Core/bin/Debug/net10.0/Core.pdb
+/home/krishna/clean-architecture/Core/bin/Debug/net10.0/Data.dll
+/home/krishna/clean-architecture/Core/bin/Debug/net10.0/Domain.dll
+/home/krishna/clean-architecture/Core/bin/Debug/net10.0/Data.pdb
+/home/krishna/clean-architecture/Core/bin/Debug/net10.0/Domain.pdb
+/home/krishna/clean-architecture/Core/obj/Debug/net10.0/Core.csproj.AssemblyReference.cache
+/home/krishna/clean-architecture/Core/obj/Debug/net10.0/Core.GeneratedMSBuildEditorConfig.editorconfig
+/home/krishna/clean-architecture/Core/obj/Debug/net10.0/Core.AssemblyInfoInputs.cache
+/home/krishna/clean-architecture/Core/obj/Debug/net10.0/Core.AssemblyInfo.cs
+/home/krishna/clean-architecture/Core/obj/Debug/net10.0/Core.csproj.CoreCompileInputs.cache
+/home/krishna/clean-architecture/Core/obj/Debug/net10.0/Core.csproj.Up2Date
+/home/krishna/clean-architecture/Core/obj/Debug/net10.0/Core.dll
+/home/krishna/clean-architecture/Core/obj/Debug/net10.0/refint/Core.dll
+/home/krishna/clean-architecture/Core/obj/Debug/net10.0/Core.pdb
+/home/krishna/clean-architecture/Core/obj/Debug/net10.0/ref/Core.dll
