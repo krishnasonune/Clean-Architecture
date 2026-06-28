@@ -13,8 +13,9 @@ public class CoreLogic
 
     public void Run()
     {
-        Movies movies = new(){Title = "Inception"};
-        var res = _movieRepository.getTitle();
-        Console.WriteLine($"Movie: {res}");
+        var result = _movieRepository.addMovie();
+        Console.WriteLine($"Movie Added: {result}");
+        var title = _movieRepository.getTitle();
+        Console.WriteLine($"Movie Title: {title}");
     }
 }

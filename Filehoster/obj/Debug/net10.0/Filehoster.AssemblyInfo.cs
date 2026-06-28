@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Filehoster")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ae5302293345cd01336e2def518995179203a789")]
 [assembly: System.Reflection.AssemblyProductAttribute("Filehoster")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Filehoster")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

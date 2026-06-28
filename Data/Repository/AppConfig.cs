@@ -6,12 +6,8 @@ namespace Data.Repository;
 
 public class AppConfig : IAppConfig
 {
-    private readonly IConfiguration _configuration;
-    public AppConfig(IConfiguration configuration)
-    {
-        _configuration = configuration;
-    }
-
-    public string Title => _configuration["Title"] ?? throw new NotImplementedException();
+    public string Title {get; set;}
+    public double Ratings {get; set;}
+    public string System {get; set;} = string.Empty;
 }
 

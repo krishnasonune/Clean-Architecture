@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "FileHoster": {
+      "commandName": "Project",
+      "commandLineArgs": "Mine UAT"
+    }
+  }
+}

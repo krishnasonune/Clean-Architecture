@@ -6,4 +6,5 @@ namespace Domain.Interface;
 public interface IMovieRepository
 {
     string getTitle();
+    bool addMovie();
 }
